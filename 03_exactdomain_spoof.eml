@@ -1,0 +1,14 @@
+Delivered-To: test-abc@mail-tester.com
+Received: from unknown (dynamic-178-40-xx-xx.o2.sk [178.40.12.34]) by mail-tester.com; Sat, 22 Nov 2026 02:02:00 -0800
+Authentication-Results: mail-tester.com;
+       dkim=none;
+       spf=softfail (mail-tester.com: domain of maloonbaloon.com does not designate 178.40.12.34 as permitted sender) smtp.mailfrom=security@maloonbaloon.com;
+       dmarc=fail (p=NONE sp=NONE dis=NONE) header.from=maloonbaloon.com
+Return-Path: <security@maloonbaloon.com>
+From: Account Security <security@maloonbaloon.com>
+To: test-abc@mail-tester.com
+Subject: Urgent: verify your account
+Message-ID: <spoof-exact-0003@maloonbaloon.com>
+Date: Sat, 22 Nov 2026 11:01:40 +0100
+
+Please verify your account immediately at the link below.

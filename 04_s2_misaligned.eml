@@ -1,0 +1,14 @@
+Delivered-To: dancihalaj@gmail.com
+Received: from mail.duscripto.com (webdock.vps [193.182.128.229]) by mx.google.com; Sat, 22 Nov 2026 11:39:00 -0800
+Authentication-Results: mx.google.com;
+       dkim=none;
+       spf=pass (google.com: domain of bounce@duscripto.com designates 193.182.128.229 as permitted sender) smtp.mailfrom=bounce@duscripto.com;
+       dmarc=fail (p=NONE sp=NONE dis=NONE) header.from=maloonbaloon.com
+Return-Path: <bounce@duscripto.com>
+From: Account Security <security@maloonbaloon.com>
+To: dancihalaj@gmail.com
+Subject: Security notice
+Message-ID: <spoof-s2-0004@duscripto.com>
+Date: Sat, 22 Nov 2026 20:38:30 +0100
+
+A different envelope domain passes SPF, but the visible From is misaligned.

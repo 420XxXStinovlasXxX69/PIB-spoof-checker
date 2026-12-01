@@ -1,0 +1,14 @@
+Delivered-To: dancihalaj@gmail.com
+Received: by 2002:a05:6214 with SMTP id q7; Sat, 22 Nov 2026 02:25:00 -0800 (PST)
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@maloonbaloon.com header.s=szn1 header.b=Zz99Yy88;
+       spf=pass (google.com: domain of maloon@maloonbaloon.com designates 77.75.74.10 as permitted sender) smtp.mailfrom=maloon@maloonbaloon.com;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=maloonbaloon.com
+Return-Path: <maloon@maloonbaloon.com>
+From: "Seznam Security" <maloon@maloonbaloon.com>
+To: dancihalaj@gmail.com
+Subject: Vasa schranka bude zrusena
+Message-ID: <spoof-dn-0002@maloonbaloon.com>
+Date: Sat, 22 Nov 2026 02:25:51 +0100
+
+Your mailbox will be cancelled within 24 hours. Confirm here to keep it active.

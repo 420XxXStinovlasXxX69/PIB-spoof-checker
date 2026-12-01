@@ -1,0 +1,14 @@
+Delivered-To: dancihalaj@gmail.com
+Received: from mail.maloonbaloon.sk (vps2.example.net [203.0.113.50]) by mx.google.com; Sat, 22 Nov 2026 12:15:00 -0800
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@maloonbaloon.sk header.s=default header.b=Qw12Er34;
+       spf=pass (google.com: domain of admin@maloonbaloon.sk designates 203.0.113.50 as permitted sender) smtp.mailfrom=admin@maloonbaloon.sk;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=maloonbaloon.sk
+Return-Path: <admin@maloonbaloon.sk>
+From: "Maloon Baloon Support" <admin@maloonbaloon.sk>
+To: dancihalaj@gmail.com
+Subject: Please re-confirm your billing details
+Message-ID: <spoof-cousin-0005@maloonbaloon.sk>
+Date: Sat, 22 Nov 2026 21:14:10 +0100
+
+Your billing details need to be re-confirmed. This is NOT maloonbaloon.com.
